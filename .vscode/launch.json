@@ -40,6 +40,18 @@
         "console": "integratedTerminal",
         "cwd": "${workspaceFolder}/GaussianGraph",
         "justMyCode": true
+    },
+    {
+        "name": "调试 train",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/GaussianGraph/train.py",
+        "args": [
+             "-s", "/home/zhengwu/Desktop/3D-Gaussian/GaussianGraph/dataset/data_hua", "-m", "output/playroom_experiment", "--save_memory", "--sam_level", "0"
+        ],
+        "console": "integratedTerminal",
+        "cwd": "${workspaceFolder}/GaussianGraph",
+        
     }
     ]
 }
